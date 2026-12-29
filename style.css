@@ -7,7 +7,7 @@
 .parent{
    
     /* border: 2px solid; */
-    /* background-color: #E7F3F1; */
+    background-color: #F3F9F9;
     /* height: 100vh; */
 }
 .section{
@@ -140,6 +140,13 @@ p{
 #black{
     color: black;
 }
+.section1{
+    /* height: 170vh; */
+}
+
+
+
+
 .trust{
     text-align: center;
     font-size: 14px;
@@ -158,13 +165,22 @@ p{
 hr{
     color: #6e7070;
     margin-top: 50px;
-    margin-bottom: 50px;
+    margin-bottom: 140px;
 }
 .mobile{
     color: #1A7A6E;
-    text-align: center;
+    /* text-align: center; */
     display: flex;
     justify-content: center;
+    /* align-items: center; */
+    justify-self: center;
+    border: 1px solid #59a39a;
+    border-radius: 15px;
+    background-color: #E2EFEE;
+    width: 150px;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px;
 }
 .circle{
     width: 7px;
@@ -174,4 +190,30 @@ hr{
     border-radius: 50%;
     background-color: #1A7A6E;
     margin-top: 5px;
+}
+
+h2{
+    font-size: 3rem;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.app{
+    text-align: center;
+}
+.section2{}
+
+.platform{
+     color: #1A7A6E;
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    justify-self: center;
+    border: 1px solid #59a39a;
+    border-radius: 15px;
+    background-color: #E2EFEE;
+    width: 210px;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px;
 }
