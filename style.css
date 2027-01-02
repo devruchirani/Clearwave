@@ -7,13 +7,14 @@
 .parent{
    
     /* border: 2px solid; */
-    background-color: #F3F9F9;
+    
     /* height: 100vh; */
 }
 .section{
-   background-color: #E7F3F1;
+   /* background-color: #e8efee; */
    height: 100vh;
    padding: 30px 250px 30px 200px;
+   background-color: #E7F4F1;
 }
 
 .top{
@@ -143,6 +144,7 @@ p{
 }
 .section1{
     /* height: 170vh; */
+    background-color: #E7F4F1;
 }
 
 
@@ -200,6 +202,7 @@ h2{
 }
 .app{
     text-align: center;
+    background-color: #F3F9F9;
 }
 .img{
     background-image: url(./mobile.png);
@@ -213,10 +216,12 @@ h2{
 } 
 .section2{
     /* text-align: center; */
+   
 }
 
+
 .platform{
-     color: #1A7A6E;
+    color: #1A7A6E;
     /* text-align: center; */
     display: flex;
     justify-content: center;
@@ -282,7 +287,7 @@ h3{
     margin-top: 150px;
 }
 .onleft{
-    margin-left: 50px;
+    margin-left: 100px;
 }
 .onright{
     background-image: url(./online.png);
@@ -292,3 +297,62 @@ h3{
     width: 560px;
     height: 400px;
 }
+.box{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 130px;
+}
+.box1{
+    height: 200px;
+    width: 320px;
+    /* border: 1px solid; */
+    border-right: 1px solid rgb(187, 185, 185);
+    padding: 20px;
+}
+.box1:hover{
+    background-color: white;
+}
+.line{
+    width: 40px;
+    height: 1px;
+    border: 1px solid #1A7A6E;
+    border-radius: 5px;
+    background-color: #1A7A6E;
+    margin-bottom: 20px;
+}
+.line:hover{
+    width: 60px;
+    height: 2px;
+    border: 1px solid #1A7A6E;
+    border-radius: 5px;
+    background-color: #1A7A6E;
+}
+.numm{
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 10px 20px 10px 1px;
+    /* border: 2px solid; */
+}
+span>#num1{
+    font-size: 30px;
+}
+.app.circle+span+h2+p
+.price{
+    color: #1A7A6E;
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    justify-self: center;
+    border: 1px solid #59a39a;
+    border-radius: 15px;
+    background-color: #E2EFEE;
+    width: 210px;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 5px;
+    margin-top: 100px;
+}
+
+
+
